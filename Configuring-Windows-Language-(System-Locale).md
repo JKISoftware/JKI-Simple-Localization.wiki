@@ -1,3 +1,5 @@
+The following screenshots show, roughly, how to configure Windows Language in order to use this library. This documentation needs to be improved.
+
 ![image](https://user-images.githubusercontent.com/381432/35308319-fa3ed2d6-005b-11e8-96e2-7a26f1d1ffe9.png)
 
 ![image](https://user-images.githubusercontent.com/381432/35308336-10ee982c-005c-11e8-82bd-f0a713b92281.png)
