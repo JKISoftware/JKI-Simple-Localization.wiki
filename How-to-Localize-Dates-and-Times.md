@@ -1,0 +1,1 @@
+Use the different named keys to store the date & time format string and then call Get Localized Phrase to obtain the date & time string for the current language, then pass this format string into the function you're calling to do the conversion.
