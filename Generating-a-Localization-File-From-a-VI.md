@@ -6,4 +6,4 @@
 4. Enter the language of the current text on the VI front panel under Current Language, and another language that will be added to the dictionary under Additional Language. 
 ![set language](https://user-images.githubusercontent.com/19363262/37104636-83c1d006-222d-11e8-8d7a-6ddd363d2101.png)
 5. When the file is created, you may open the file in a text editor and add the translations for the additional language and save the file.
-![2018-03-07_17-41-34](https://user-images.githubusercontent.com/19363262/37105193-d7594680-222e-11e8-8016-3be985abfc5a.png)
+![2018-03-07_17-43-43](https://user-images.githubusercontent.com/19363262/37105315-1bfb38a2-222f-11e8-9734-b8be9e9cd0f2.png)
