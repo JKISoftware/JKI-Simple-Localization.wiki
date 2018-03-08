@@ -10,4 +10,4 @@ Useful documentation pages:
 
 - [Example Dictionary File](https://github.com/JKISoftware/JKI-Simple-Localization/wiki/Example-Dictionary-File) - Gives an example of the dictionary file.
 
--[Localizing Dates and Times](https://github.com/JKISoftware/JKI-Simple-Localization/wiki/How-to-Localize-Dates-and-Times) - Explains how to show localized date and time strings. 
+- [Localizing Dates and Times](https://github.com/JKISoftware/JKI-Simple-Localization/wiki/How-to-Localize-Dates-and-Times) - Explains how to show localized date and time strings. 
